@@ -27,3 +27,6 @@
 
 * Now Give command 
     >west update
+
+**Install Python Dependencies**
+  > pip3 install -r zephyr/scripts/requirements.txt

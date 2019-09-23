@@ -20,5 +20,9 @@
 
 * To get the Repository use below Command in CMD. 
     > west init -m https://github.com/Embedded-Linux-Support/zephyr.git [Local Folder Path]
+
+*  Change Directory to [Local Folder Path]
+  > CD [Local Folder Path]
+
 * Now Give command 
     >west update

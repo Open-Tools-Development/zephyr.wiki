@@ -16,7 +16,8 @@
 
    >choco install git python ninja dtc-msys2 gperf
 
-
+* Installing west
+>pip3 install -U west
 
 * To get the Repository use below Command in CMD. 
     > west init -m https://github.com/Embedded-Linux-Support/zephyr.git [Local Folder Path]
